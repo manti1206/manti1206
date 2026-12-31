@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Mobile-0f172a?style=flat-square&logo=github&logoColor=white" alt="Focus" />
   <img src="https://img.shields.io/badge/Apps-Web_%26_Android_APK-10b981?style=flat-square&logo=android&logoColor=white" alt="Apps" />
   <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <a href="https://manti1206.github.io/CV-PORTAFOLIO/"><img src="https://img.shields.io/badge/Portafolio_%26_CV-Ver_en_vivo-7c3aed?style=flat-square&logo=githubpages&logoColor=white" alt="Portafolio & CV" /></a>
 </p>
 
 ---
